@@ -1,6 +1,6 @@
 # Travel Frog: China Journey
 
-[Play online](https://fionviber.github.io/WebTF/)
+[Play online](https://webtf.pages.dev/)
 
 The original Simplified Chinese edition is preserved.
 
